@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Country profile · AI Regulation-Innovation Index</title>
+<meta name="description" content="The AI Regulation-Innovation Index scores 50 countries and the EU on how they regulate AI and how they enable AI innovation.">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/d3.min.js"></script>
+</head>
+<body data-page="country">
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">AI Regulation-Innovation Index</a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Index</a><a href="country.html" aria-current="page">Countries</a><a href="methodology.html">Methodology</a><a href="data.html">Data</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="controls"><label>Choose an entity <select id="pick"></select></label></div>
+<h1 id="name">Loading…</h1>
+<p class="lede" id="summary"></p>
+<div class="tiles" id="tiles"></div>
+
+<h2>Scores on the 12 sub-indicators</h2>
+<div class="legend"><span><span class="sw" style="background:var(--reg)"></span>Regulation</span><span><span class="sw" style="background:var(--inn)"></span>Innovation</span><span><span class="sw" style="background:var(--ink);width:2px"></span>Median of all entities</span></div>
+<div class="chart" id="profile" style="min-height:400px"></div>
+
+<h2>Evidence</h2>
+<p class="note">The finding and source behind each score. ⚑ marks evidence the author has flagged as low confidence.</p>
+<div class="tablewrap"><table class="evidence">
+  <thead><tr><th class="l">Sub-indicator</th><th>Score</th><th class="l">Finding</th><th class="l">Source</th></tr></thead>
+  <tbody id="evidence"></tbody>
+</table></div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>AI Regulation-Innovation Index. Research by Ethan McCarthy, Laidlaw Research Scholar, Trinity College Dublin.</p>
+  <p>Evidence was gathered with AI assistance; every score was reviewed and assigned by the author against the published rubric, and all sources are listed in the evidence log.</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

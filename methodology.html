@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Methodology · AI Regulation-Innovation Index</title>
+<meta name="description" content="The AI Regulation-Innovation Index scores 50 countries and the EU on how they regulate AI and how they enable AI innovation.">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/d3.min.js"></script>
+</head>
+<body data-page="method">
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">AI Regulation-Innovation Index</a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Index</a><a href="country.html">Countries</a><a href="methodology.html" aria-current="page">Methodology</a><a href="data.html">Data</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="prose">
+<h1>Methodology</h1>
+<p class="lede">How the index is built, scored and checked.</p>
+<div class="paper-link">
+<p>The full research paper, <em>Who is Going to Win the AI Race… Safely? A Composite Index of National Strategies for AI Innovation and Regulation</em>, sets out the method, results and limitations in detail.</p>
+<a class="btn" href="https://drive.google.com/file/d/1nIRahZnAhZ3Wa0u9wgwQVEjfYMkblm7G/view?usp=sharing" target="_blank" rel="noopener">Read the research paper ↗</a>
+</div>
+
+<h2>Structure</h2>
+<p>The index covers 50 countries and the European Union as a bloc (51 entities). Each is scored from 0 to 10 on 12 sub-indicators in two pillars. Each pillar score is the average of its six sub-indicators multiplied by 5, giving 0–50. The composite adds the two pillars, giving 0–100, so every sub-indicator carries equal weight and the two pillars count equally.</p>
+<div class="split">
+<div><h3>Regulation pillar</h3><ol>
+<li>Legislative status</li><li>Risk-based classification</li><li>Enforcement architecture</li><li>Transparency and accountability</li><li>Data governance</li><li>Prohibited practices</li></ol></div>
+<div><h3>Innovation pillar</h3><ol start="7">
+<li>Public investment</li><li>Talent and skills infrastructure</li><li>Innovation-enabling regulation</li><li>Private investment</li><li>Research output</li><li>Compute and infrastructure</li></ol></div>
+</div>
+
+<h2>Two kinds of score</h2>
+<p><b>Rubric scores</b> (sub-indicators 1–6 and 9, and half of 8) place each entity on a published 0–10 scale with described anchors, based on laws, official registers and trackers. Each score names the source it rests on.</p>
+<p><b>Continuous scores</b> (7, 10, 11, 12, and half of 8) are computed from data. Each raw value is put on a log scale and converted to 0–10, with the lowest value in the sample at 0 and the 95th percentile at 10. Values above the 95th percentile score 10. The log scale stops the largest economies from pushing every other country towards 0, following the approach the UN Human Development Index uses for income.</p>
+
+<h2>Rules by sub-indicator</h2>
+<h3>Regulation</h3>
+<ul>
+<li><b>EU members</b> share the AI Act baseline: 8 on legislative status, risk classification, transparency and prohibited practices. Legislative status is 8, not 10, because the Digital Omnibus (Regulation (EU) 2026/1744) moved high-risk obligations to December 2027 and August 2028. Members differ on enforcement, depending on whether national authorities have been designated.</li>
+<li><b>Draft bills</b> count only towards legislative status: 6 if before a legislature, 5 if drafted but not introduced. Transparency is the exception, where the rubric credits draft obligations.</li>
+<li>A data protection law with rights over automated decisions scores 4 on transparency. A ban on sexual deepfakes or AI-generated child abuse material counts as one binding prohibition.</li>
+<li><b>Data governance:</b> a country whose data protection regulator is not independent of government scores at most 7. EU members are placed between 8 and 10 by GDPR enforcement intensity and their record implementing EU law.</li>
+<li>The <b>United States</b> is scored at federal level, with state laws credited where they are in force.</li>
+</ul>
+<h3>Innovation</h3>
+<ul>
+<li><b>Public investment:</b> budget-confirmed public AI spending (budgets, appropriations, cabinet-approved outlays or recorded spending), annualised over the programme's years, as a share of 2024 GDP. Announced pledges, mobilisation targets, public-bank lending, defence AI and chip-manufacturing subsidies are excluded. State-owned AI vehicles count only for domestic investment with documented capital. EU programme money counts for the EU bloc only.</li>
+<li><b>Talent:</b> 50% policy rubric, 25% LinkedIn AI talent concentration (OECD.AI, 2023–25 average) and 25% STEM participation (STEM share of graduates multiplied by the tertiary gross enrolment ratio, UNESCO).</li>
+<li><b>Innovation-enabling regulation:</b> AI regulatory sandboxes, testing regimes and safe harbours. Advisory sandboxes run by data protection authorities, and schemes that run only in one region, are capped at 6. Fintech-only sandboxes and talent visas do not count.</li>
+<li><b>Private investment:</b> estimated private AI investment per person, 2023–25 average (CSET).</li>
+<li><b>Research output:</b> 75% scale (total AI articles and citations) and 25% intensity (the same per person), following the weighting of the Tortoise Global AI Index. Within each part, articles count 30% and citations 70% (CSET, 2023–25 average).</li>
+<li><b>Compute:</b> half GPU cluster capacity per person (Epoch AI) and half cloud availability zones per person weighted by tier (OECD.AI). A facility counts for the country where it is located: the LUMI supercomputer in Kajaani, co-funded by the EU's EuroHPC programme and a consortium of countries, is credited in full to Finland.</li>
+</ul>
+
+<h2>Missing data</h2>
+<p>Where no reliable evidence was found, the entity receives the floor score of 0 and the evidence log records it as low confidence. Rwanda, Mongolia and Costa Rica were dropped from the index because they had fewer than three years of investment data for 2023–25.</p>
+
+<h2>Limitations</h2>
+<ul>
+<li>The innovation pillar partly reflects national wealth: it correlates 0.70 with GDP per person (log scale), against 0.44 for the regulation pillar.</li>
+<li>Private investment and compute are measured per person, which favours small, rich hubs such as Singapore, Israel and Switzerland.</li>
+<li>Research data counts only papers with English-language titles or abstracts, which understates countries that publish in other languages.</li>
+<li>Compute data covers an estimated 10–20% of global capacity; several entities score 0 because neither source records capacity there.</li>
+<li>Public AI budgets are rarely reported in comparable form, so public investment carries the most low-confidence scores.</li>
+<li>Differences of a point or two in the composite are within the uncertainty of the method and should not be read as real gaps.</li>
+</ul>
+
+<h2>Process</h2>
+<p>Evidence was gathered with AI assistance. Every score was reviewed and assigned by the author against the published rubric, and all sources are listed in the evidence log, which can be downloaded from the <a href="data.html">Data</a> page.</p>
+</div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>AI Regulation-Innovation Index. Research by Ethan McCarthy, Laidlaw Research Scholar, Trinity College Dublin.</p>
+  <p>Evidence was gathered with AI assistance; every score was reviewed and assigned by the author against the published rubric, and all sources are listed in the evidence log.</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

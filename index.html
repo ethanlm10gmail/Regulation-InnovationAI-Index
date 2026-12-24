@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI Regulation-Innovation Index</title>
+<meta name="description" content="The AI Regulation-Innovation Index scores 50 countries and the EU on how they regulate AI and how they enable AI innovation.">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/d3.min.js"></script>
+<script src="assets/topojson-client.min.js"></script>
+</head>
+<body data-page="home">
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">AI Regulation-Innovation Index</a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html" aria-current="page">Index</a><a href="country.html">Countries</a><a href="methodology.html">Methodology</a><a href="data.html">Data</a>
+  </nav>
+</div></header>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-map" id="radar" role="img" aria-label="World map marking the 50 countries and the EU in the index, brighter and larger where the composite score is higher"></div>
+  <div class="hero-fade" aria-hidden="true"></div>
+  <div class="map-controls" role="group" aria-label="Zoom the map">
+    <button type="button" data-zoom-region="world" aria-pressed="true">World</button>
+    <button type="button" data-zoom-region="europe" aria-pressed="false">Europe</button>
+    <button type="button" data-zoom-region="north-america" aria-pressed="false">North America</button>
+    <button type="button" data-zoom-region="latin-america" aria-pressed="false">Latin America</button>
+    <button type="button" data-zoom-region="asia-pacific" aria-pressed="false">Asia-Pacific</button>
+    <button type="button" data-zoom-region="middle-east-africa" aria-pressed="false">Middle East &amp; Africa</button>
+    <span class="zoom-steps"><button type="button" data-zoom-step="in" aria-label="Zoom in">+</button><button type="button" data-zoom-step="out" aria-label="Zoom out">−</button></span>
+  </div>
+  <div class="wrap hero-copy">
+    <h1 id="hero-title">Who is Going to Win the AI Race… Safely?</h1>
+    <div class="hero-cta"><a class="btn" href="#explore">Explore the index</a><a class="btn ghost" href="methodology.html">Methodology</a></div>
+  </div>
+  <div class="hero-legend wrap" aria-hidden="true"><span class="blip-key"></span>Larger, brighter signals mark higher composite scores. Drag to pan; pinch or hold Ctrl/⌘ and scroll to zoom. Click a signal to open the country.</div>
+</section>
+<main id="explore"><div class="wrap">
+
+<p class="note">Each entity is scored 0–10 on 12 sub-indicators. Six measure how it regulates AI and six how it enables AI innovation. Each pillar is worth 50 points, and the composite adds them to a score out of 100.</p>
+<div class="tiles" id="tiles"></div>
+
+<h2>Regulation and innovation</h2>
+<p class="note">Each dot is one entity. Dashed lines mark the median on each pillar. Point at a dot for its scores, or click it for the full profile.</p>
+<div class="controls"><label>Highlight region <select id="region"><option value="">None</option></select></label></div>
+<div class="chart" id="scatter" style="min-height:360px"></div>
+
+<h2>Composite ranking</h2>
+<p class="note">Regulation extends to the left of each name and innovation to the right, so a balanced profile looks symmetrical. The composite out of 100 is on the far right. Click a row for the country’s profile and sources.</p>
+<div class="chart" id="ranking"></div>
+<button type="button" class="btn ghost more" id="ranking-more" aria-expanded="false">Show all 51</button>
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>AI Regulation-Innovation Index. Research by Ethan McCarthy, Laidlaw Research Scholar, Trinity College Dublin.</p>
+  <p>Evidence was gathered with AI assistance; every score was reviewed and assigned by the author against the published rubric, and all sources are listed in the evidence log.</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
